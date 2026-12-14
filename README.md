@@ -50,10 +50,18 @@ Historical research CSVs are imported locally, not bundled. Legacy benchmarks ar
 
 ## Validation
 
-[GitHub Actions](https://github.com/Mvsteey/advanced-wacc-engine/actions) runs Python regression tests, notebook execution, frontend compilation and browser acceptance. Independent migration validation is pending.
+[GitHub Actions](https://github.com/Mvsteey/advanced-wacc-engine/actions) runs Python regression tests, notebook execution, frontend compilation and browser acceptance. Independent financial and browser validation passed on commit `c4e7291`. Subsequent documentation changes require revalidation.
 
 ## Documentation
 
 [Methodology](docs/methodology.md) · [Data guide](docs/market-data.md) · [Financial audit](docs/financial-methodology-audit.md) · [Changelog](CHANGELOG.md)
 
 MIT license. Educational research software, not financial advice.
+
+## Known limitations
+
+- A user-provided local screenshot showed a Not Found error in historical sovereign risk intelligence; the cause has not been established.
+- Configurable scenario outputs and displayed differences require further reconciliation against the selected base case. Do not rely on these outputs for financing decisions until reconciled.
+- Historical source values remain provisional unless independently verified.
+
+These items are deferred to a future maintenance release.
