@@ -17,7 +17,23 @@ React · TypeScript · Tailwind CSS · Recharts · FastAPI · Python · pandas �
 
 ## Application previews
 
-Authentic screenshots will be added after visual review. Browser acceptance tests generate application previews as CI artifacts.
+### Executive Dashboard
+
+![Executive Dashboard](docs/screenshots/dashboard.webp)
+
+### WACC Calculator
+
+![WACC Calculator](docs/screenshots/calculator.webp)
+
+### Historical Equity Risk Premium
+
+![Historical ERP](docs/screenshots/historical-erp.webp)
+
+### Long-term ERP series
+
+![Long-term ERP](docs/screenshots/historical-erp-long-term.webp)
+
+Screenshots show an owner-operated local instance. Historical values are subject to the research limitations below.
 
 ## Run locally
 
